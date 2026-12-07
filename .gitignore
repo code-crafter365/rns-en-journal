@@ -1,0 +1,13 @@
+node_modules/
+client/dist/
+server/.env
+server/uploads/*
+!server/uploads/.gitkeep
+data/
+cms/.env
+cms/data/
+cms/uploads/*
+!cms/uploads/.gitkeep
+cms/deploy/
+cms/ui/dist/
+deploy/
